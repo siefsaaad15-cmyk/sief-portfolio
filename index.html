@@ -165,6 +165,16 @@ html[dir="rtl"] .marquee-track{animation-direction:reverse}
 .about p{color:var(--muted);margin:18px 0 24px;max-width:40em}
 .skills{display:flex;gap:10px;flex-wrap:wrap;list-style:none;margin-bottom:30px}
 .skills li{border:1px solid var(--border);background:var(--glass);border-radius:999px;padding:6px 16px;font-size:.9rem;font-weight:600}
+/* CERTIFICATIONS */
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.cert-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:30px 26px;transition:transform .3s,border-color .3s}
+.cert-card:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.55)}
+.cert-card .cat{color:var(--accent2);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.cert-card h3{font-size:1.2rem;margin:6px 0 8px}
+.cert-card p{color:var(--muted);font-size:.95rem}
+.cert-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.cert-links a{color:#A78BFA;font-weight:700;font-size:.92rem}
+.cert-links a:hover{color:var(--text)}
 /* CONTACT */
 .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:var(--bg2);border:1px solid var(--border);
   border-radius:28px;padding:clamp(24px,4vw,44px)}
@@ -337,6 +347,7 @@ body:not(.ready) .reveal{transition:none}
     <a href="#services" data-i18n="navServices">خدماتي</a>
     <a href="#process" data-i18n="navProcess">طريقة الشغل</a>
     <a href="#about" data-i18n="navAbout">عني</a>
+    <a href="#certifications" data-i18n="navCerts">شهاداتي</a>
   </nav>
   <div class="nav-actions">
     <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
@@ -484,6 +495,23 @@ body:not(.ready) .reveal{transition:none}
         </ul>
         <a class="btn btn-primary" href="assets/sief-cv.pdf" download data-track="cv_download" data-i18n="aboutCv">حمّل الـ CV</a>
       </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="certEyebrow">شهادات معتمدة</p>
+      <h2 data-i18n="certTitle">شهاداتي</h2>
+      <p class="section-sub" data-i18n="certSub">شهادات رسمية من Google وHubSpot وHP — اضغط للتحقق أو شوف الشهادة نفسها.</p>
+    </div>
+    <div class="cert-grid">
+      <article class="cert-card reveal"><span class="cat">Google Skillshop</span><h3>Google Ads Search Certification</h3><p>90.4% • 2026 – 2027</p><div class="cert-links"><a href="https://skillshop.credential.net/be6cb9eb-5515-4387-919f-b4f88735ff60" target="_blank" rel="noopener" data-i18n="certVerify">رابط التحقق الرسمي</a><a href="assets/certificates/google-ads-search.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
+      <article class="cert-card reveal"><span class="cat">Google Skillshop</span><h3>Google Analytics Certification (GA4)</h3><p>94% • 2026 – 2027</p><div class="cert-links"><a href="https://skillshop.credential.net/9e7d3cc1-325e-4bf7-a6db-2453b8f9eb63" target="_blank" rel="noopener" data-i18n="certVerify">رابط التحقق الرسمي</a><a href="assets/certificates/google-analytics-ga4.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
+      <article class="cert-card reveal"><span class="cat">Google Skillshop</span><h3>Google Ads Measurement Certification</h3><p>94% • 2026 – 2027</p><div class="cert-links"><a href="https://skillshop.credential.net/13fbe46f-1b18-4c70-ac6b-e840c9887e60" target="_blank" rel="noopener" data-i18n="certVerify">رابط التحقق الرسمي</a><a href="assets/certificates/google-ads-measurement.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
+      <article class="cert-card reveal"><span class="cat">HubSpot Academy</span><h3>Digital Marketing Certified</h3><p>58/60 • 2026 – 2029</p><div class="cert-links"><a href="assets/certificates/hubspot-digital-marketing.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
+      <article class="cert-card reveal"><span class="cat">HP LIFE</span><h3>Social Media Marketing</h3><p>2026</p><div class="cert-links"><a href="assets/certificates/hp-life-social-media-marketing.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
+      <article class="cert-card reveal"><span class="cat">Google Skillshop</span><h3>Digital Marketing Fundamentals</h3><p>2026</p><div class="cert-links"><a href="assets/certificates/google-digital-marketing-fundamentals.pdf" target="_blank" rel="noopener" data-i18n="certView">شوف الشهادة</a></div></article>
     </div>
   </section>
 

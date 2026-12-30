@@ -3,7 +3,7 @@ const WA_NUMBER = (window.SIEF_CONFIG && window.SIEF_CONFIG.whatsapp) || '201008
 
 const I18N = {
   ar: {
-    skip:'تخطي للمحتوى', navWork:'أعمالي', navResults:'النتائج', navServices:'خدماتي', navProcess:'طريقة الشغل', navAbout:'عني', navCta:'ابدأ مشروعك',
+    skip:'تخطي للمحتوى', navWork:'أعمالي', navResults:'النتائج', navServices:'خدماتي', navProcess:'طريقة الشغل', navAbout:'عني', navCerts:'شهاداتي', navCta:'ابدأ مشروعك',
     heroEyebrow:'SIEF — Digital Creative', heroName:'سيف.', heroLine1:'بصنع تجارب رقمية', heroLine2:'تلفت الانتباه وتحقق نتائج.',
     heroSub:'مونتاج يوقف السكرول، تسويق بيكبّر براندك، إعلانات AI ومواقع بتبيع. شغل حقيقي ونتائج موثقة — شوف بنفسك.',
     heroCta1:'شاهد أعمالي', heroCta2:'ابدأ مشروعك',
@@ -18,7 +18,7 @@ const I18N = {
     procEyebrow:'طريقة الشغل', procTitle:'من الفكرة للنشر في ٥ خطوات',
     aboutEyebrow:'عني', aboutTitle:'إبداع × تكنولوجيا × تسويق',
     aboutBody:'أنا سيف، صانع محتوى رقمي بيشتغل في المونتاج والتسويق وإعلانات الذكاء الاصطناعي وتطوير المواقع. بؤمن إن المحتوى الحلو لوحده مش كفاية: لازم يوصل للناس الصح ويحقق نتيجة. عشان كده كل مشروع عندي بيبدأ من الهدف، مش من الأداة.',
-    aboutCv:'حمّل الـ CV',
+    aboutCv:'حمّل الـ CV', certEyebrow:'شهادات معتمدة', certTitle:'شهاداتي', certSub:'شهادات رسمية من Google وHubSpot وHP — اضغط للتحقق أو شوف الشهادة نفسها.', certVerify:'رابط التحقق الرسمي', certView:'شوف الشهادة',
     conEyebrow:'ابدأ مشروعك', conTitle:'عندك فكرة؟ خلينا ننفذها',
     conSub:'دقيقة واحدة: املأ البيانات وواتساب هيفتح برسالة جاهزة. من غير تسجيل ومن غير انتظار.',
     fName:'اسمك', fPhone:'رقم واتساب', fType:'نوع المشروع', fDesc:'تفاصيل المشروع',
@@ -31,7 +31,7 @@ const I18N = {
     marquee:['Video Editing','Digital Marketing','AI Commercials','Web Development','Social Media','Brand Growth']
   },
   en: {
-    skip:'Skip to content', navWork:'Work', navResults:'Results', navServices:'Services', navProcess:'Process', navAbout:'About', navCta:'Start a Project',
+    skip:'Skip to content', navWork:'Work', navResults:'Results', navServices:'Services', navProcess:'Process', navAbout:'About', navCerts:'Certifications', navCta:'Start a Project',
     heroEyebrow:'SIEF — Digital Creative', heroName:'SIEF.', heroLine1:'I Create Digital Experiences', heroLine2:'That Move People.',
     heroSub:'Scroll-stopping editing, marketing that grows your brand, AI commercials and websites that sell. Real work, documented results — see for yourself.',
     heroCta1:'View My Work', heroCta2:'Start a Project',
@@ -46,7 +46,7 @@ const I18N = {
     procEyebrow:'Process', procTitle:'From Idea to Publish in 5 Steps',
     aboutEyebrow:'About', aboutTitle:'Creativity × Technology × Marketing',
     aboutBody:'I am Sief, a digital creative working across video editing, marketing, AI commercials and website development. Great content alone is not enough — it has to reach the right people and deliver a result. That is why every project starts with the goal, not the tool.',
-    aboutCv:'Download CV',
+    aboutCv:'Download CV', certEyebrow:'Certified', certTitle:'My Certifications', certSub:'Official certifications from Google, HubSpot and HP — verify them or view each certificate.', certVerify:'Official verification', certView:'View certificate',
     conEyebrow:'Start a Project', conTitle:'Have an Idea? Let’s Build It',
     conSub:'One minute: fill in the details and WhatsApp opens with a ready message. No sign-up, no waiting.',
     fName:'Your name', fPhone:'WhatsApp number', fType:'Project type', fDesc:'Project details',
